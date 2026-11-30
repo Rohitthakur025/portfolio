@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rohit Thakur – Digital Marketer Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700&family=Allura&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070607;--panel:#0e0b0c;--line:#2a1b1d;--red:#d4141c;--red2:#7a0b10;--txt:#f3efee;--mut:#a39a99;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:Manrope,system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;margin:0;letter-spacing:.01em;text-transform:uppercase}
+.top{display:flex;justify-content:space-between;padding:22px 0;font-size:13px;color:var(--mut);border-bottom:1px solid var(--line)}
+.top b{color:var(--red);display:block;font-weight:700}
+.hero{position:relative;overflow:hidden;min-height:640px;border-bottom:1px solid var(--line)}
+.big{position:absolute;left:50%;top:-10px;transform:translateX(-50%);font-family:Anton,Impact,sans-serif;font-size:clamp(110px,24vw,330px);line-height:1;color:var(--red);white-space:nowrap;-webkit-mask-image:linear-gradient(#000 25%,transparent 92%);mask-image:linear-gradient(#000 25%,transparent 92%);animation:rise 1.1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateX(-50%) translateY(40px)}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr 220px;gap:20px;align-items:end;min-height:640px;padding-bottom:40px}
+.me .hi{font-family:Allura,cursive;font-size:38px;color:var(--txt);line-height:1}
+.me h1{font-size:clamp(54px,8vw,92px);line-height:.95;margin:6px 0 14px}
+.role{color:var(--red);font-weight:700;margin:0 0 12px}
+.me p{color:var(--mut);max-width:34ch;margin:0 0 20px;font-size:15px}
+.cta{display:inline-block;border:1px solid var(--red);padding:12px 22px;border-radius:40px;font-weight:700;font-size:14px;transition:background .2s}
+.cta:hover{background:var(--red)}
+.photo{align-self:stretch;margin-top:90px;border-radius:200px 200px 0 0;background:radial-gradient(circle at 50% 28%,#3a2a2c 0 14%,transparent 15%),radial-gradient(ellipse at 50% 100%,#1b1214 0 48%,transparent 49%),linear-gradient(#150d0f,#050405);border:1px solid var(--line);display:flex;align-items:flex-end;justify-content:center;color:#5c4a4c;font-size:12px;padding:14px;text-align:center}
+.stats{display:grid;gap:0}
+.stats div{border-bottom:1px solid var(--line);padding:14px 0;display:flex;align-items:baseline;gap:14px}
+.stats div:last-child{border:0}
+.stats strong{font-family:Anton,sans-serif;font-weight:400;font-size:44px;color:var(--red);line-height:1;min-width:92px}
+.stats span{font-size:12px;color:var(--mut)}
+section{padding:70px 0;border-bottom:1px solid var(--line)}
+.head{display:flex;align-items:center;gap:24px;margin-bottom:34px}
+.head h2{font-size:30px}
+.head i{flex:1;height:1px;background:var(--line)}
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.case{background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s}
+.case:hover{border-color:var(--red)}
+.viz{height:190px;padding:18px;display:flex;align-items:flex-end;gap:7px;background:linear-gradient(160deg,#1a0c0e,#080607)}
+.viz span{flex:1;background:linear-gradient(var(--red),var(--red2));border-radius:3px 3px 0 0}
+.viz.ring{align-items:center;justify-content:center}
+.ring b{width:130px;height:130px;border-radius:50%;display:grid;place-items:center;font-family:Anton,sans-serif;font-weight:400;font-size:34px;background:conic-gradient(var(--red) 0 78%,#2a1b1d 0)}
+.ring b em{width:104px;height:104px;border-radius:50%;background:#0b0809;display:grid;place-items:center;font-style:normal}
+.viz.line svg{width:100%;height:100%}
+.case div.t{padding:18px 20px 22px}
+.case h3{font-size:22px}
+.case small{color:var(--mut);display:block;margin:2px 0 12px}
+.case p{margin:0;font-size:14px;color:var(--mut)}
+.case p b{color:var(--red);font-size:18px}
+.two{display:grid;grid-template-columns:1fr 1.2fr;gap:50px}
+.two h2{font-size:26px;margin-bottom:26px}
+.lbl{color:var(--red);font-weight:700;font-size:14px;margin:22px 0 10px}
+.edu{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.edu small{color:var(--mut);display:block}
+.edu em{font-style:normal;color:var(--red);font-size:13px;white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{border:1px solid var(--line);border-radius:4px;padding:6px 12px;font-size:12px;color:var(--mut)}
+ol{list-style:none;margin:0;padding:0;counter-reset:s}
+ol li{counter-increment:s;display:grid;grid-template-columns:46px 1fr;gap:16px;padding-bottom:22px;position:relative}
+ol li::before{content:counter(s);width:40px;height:40px;border:1px solid var(--red);border-radius:50%;display:grid;place-items:center;font-family:Anton,sans-serif;color:var(--red);background:var(--bg);z-index:1}
+ol li::after{content:"";position:absolute;left:19.5px;top:40px;bottom:0;width:1px;background:var(--line)}
+ol li:last-child::after{display:none}
+ol b{color:var(--red);font-size:14px}
+ol span{display:block;color:var(--mut);font-size:14px}
+.quote{margin-top:46px;background:linear-gradient(150deg,var(--red),var(--red2));border-radius:6px;padding:34px 38px;display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+.quote p{font-size:clamp(20px,3vw,30px);margin:0;max-width:26ch;line-height:1.3;font-weight:500}
+.quote span{font-family:Allura,cursive;font-size:40px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.contact h2{font-size:clamp(40px,6vw,64px);line-height:1}
+.contact p{color:var(--mut);max-width:36ch}
+.rows a{display:flex;gap:16px;align-items:center;padding:15px 0;border-bottom:1px solid var(--line);transition:color .2s}
+.rows a:hover{color:var(--red)}
+.rows i{width:40px;height:40px;border:1px solid var(--red);border-radius:50%;display:grid;place-items:center;color:var(--red);font-style:normal;font-size:14px}
+footer{padding:26px 0;color:var(--mut);font-size:12px;text-align:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;min-height:auto;padding-top:300px}.photo{display:none}.stats{grid-template-columns:repeat(3,1fr)}.stats div{flex-direction:column;gap:2px;border:0}.cases,.two,.contact{grid-template-columns:1fr}.hero{min-height:0}}
+@media(prefers-reduced-motion:reduce){.big{animation:none}}
+</style>
+</head>
+<body>
+<div class="wrap"><div class="top"><div><b>Digital marketer</b>Growth &amp; performance strategist</div><div>Taking new clients</div></div></div>
+
+<header class="hero">
+  <div class="big" aria-hidden="true">PORTFOLIO</div>
+  <div class="wrap">
+    <div class="me">
+      <div class="hi">Hello, I’m</div>
+      <h1>Rohit<br>Thakur</h1>
+      <p class="role">Digital marketer &amp; growth strategist</p>
+      <p>I plan and run campaigns across search, social and email that bring in customers you can measure, not just clicks.</p>
+      <a class="cta" href="#contact">Book a strategy call</a>
+    </div>
+    <div class="photo">Add your portrait here</div>
+    <div class="stats">
+      <div><strong>1+</strong><span>Year of experience</span></div>
+      <div><strong>5+</strong><span>Companies worked with</span></div>
+      <div><strong>9</strong><span>Marketing skills</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="work"><div class="wrap">
+  <div class="head"><h2>Selected case studies</h2><i></i></div>
+  <div class="cases">
+    <article class="case">
+      <div class="viz" aria-hidden="true"><span style="height:25%"></span><span style="height:34%"></span><span style="height:30%"></span><span style="height:52%"></span><span style="height:64%"></span><span style="height:78%"></span><span style="height:95%"></span></div>
+      <div class="t"><h3>Veloce Bikes</h3><small>E-commerce · Paid search &amp; social</small><p><b>3.8x</b> return on ad spend in 5 months, with cost per sale cut by 41%.</p></div>
+    </article>
+    <article class="case">
+      <div class="viz ring" aria-hidden="true"><b><em>78%</em></b></div>
+      <div class="t"><h3>Woodcraft</h3><small>Furniture · Email &amp; lifecycle</small><p><b>+78%</b> repeat purchases after a new welcome and win-back email flow.</p></div>
+    </article>
+    <article class="case">
+      <div class="viz line" aria-hidden="true"><svg viewBox="0 0 300 150" preserveAspectRatio="none"><path d="M0 130 C40 120 60 125 90 100 S150 90 180 60 S250 40 300 12" fill="none" stroke="#d4141c" stroke-width="4"/><path d="M0 130 C40 120 60 125 90 100 S150 90 180 60 S250 40 300 12 V150 H0Z" fill="#d4141c" opacity=".12"/></svg></div>
+      <div class="t"><h3>Urbanic</h3><small>Fashion media · SEO &amp; content</small><p><b>212%</b> growth in organic traffic within a year of a new content plan.</p></div>
+    </article>
+  </div>
+</div></section>
+
+<section><div class="wrap two">
+  <div>
+    <h2>Education &amp; skills</h2>
+    <div class="lbl">Education</div>
+    <div class="edu"><div>B.Com (Bachelor of Commerce)</div></div>
+    <div class="edu"><div>Digital Marketing Certification</div></div>
+    
+    <div class="lbl">Skills</div>
+    <div class="tags"><span>SEO</span><span>Meta Ads</span><span>Google Ads</span><span>Social media marketing</span><span>Content marketing</span><span>Email marketing</span><span>Analytics</span><span>Design</span><span>Lead generation</span></div>
+  </div>
+  <div>
+    <h2>How I work</h2>
+    <ol>
+      <li><div><b>Discover</b><span>Audit the numbers, the audience and the goals.</span></div></li>
+      <li><div><b>Plan</b><span>Pick channels, budget and the one metric that matters.</span></div></li>
+      <li><div><b>Create</b><span>Write ads, emails and pages built around the offer.</span></div></li>
+      <li><div><b>Launch</b><span>Go live in stages and test every message.</span></div></li>
+      <li><div><b>Optimize</b><span>Report weekly and shift budget to what converts.</span></div></li>
+    </ol>
+    <div class="quote"><p>Good marketing isn’t loud. It’s the right message reaching the right person.</p><span>Rohit</span></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+  <div><h2>Let’s grow<br>your brand</h2><p>I’m open to new campaigns and retainers. Tell me your goal and I’ll reply within two working days.</p></div>
+  <div class="rows">
+    <a href="mailto:rt3070981@gmail.com"><i>@</i>rt3070981@gmail.com</a>
+    <a href="https://digitalwithrohit.in/" target="_blank" rel="noopener"><i>www</i>digitalwithrohit.in</a>
+    <a href="https://www.linkedin.com/in/rohit-thakur99/" target="_blank" rel="noopener"><i>in</i>linkedin.com/in/rohit-thakur99</a>
+    
+    <a href="tel:+919996585941"><i>☎</i>+91 99965 85941</a>
+    
+  </div>
+</div></section>
+<footer>© 2026 Rohit Thakur. Digital marketer.</footer>
+</body>
+</html>
